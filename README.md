@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Daniel 👋
 
-<!--
-**DanDan2110/DanDan2110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Sistemas de Informação na Univale e Técnico em
+Desenvolvimento de Sistemas pelo Senac. Busco uma oportunidade
+em TI para crescer em Desenvolvimento, Análise de Sistemas e
+Banco de Dados.
 
-Here are some ideas to get you started:
+## 🚀 Projeto em andamento
+Ferramenta de gestão e classificação de currículos com apoio de IA,
+desenvolvida em equipe de 3 pessoas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias (nível básico)
+Python · PHP · JavaScript · HTML · CSS · Bootstrap
+
+## 📫 Contato
+nepomucenodani1@gmail.com
