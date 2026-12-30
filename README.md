@@ -9,7 +9,7 @@ Ferramenta de gestão e classificação de currículos com apoio de IA,
 desenvolvida em equipe de 3 pessoas.
 
 ## 🛠️ Tecnologias do meu interesse pessoal
-Python · PHP · JavaScript · HTML · CSS · Bootstrap
+Python · PHP · JavaScript · HTML · CSS · Git e  GitHub
 
 ## 📫 Contato
 nepomucenodani1@gmail.com
